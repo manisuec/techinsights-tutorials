@@ -10,6 +10,7 @@ Each folder is a self-contained example. Clone the whole repo or just `cd` into 
 | [nodejs-test-runner](./nodejs-test-runner) | [Node’s Native Test Runner vs Jest vs Vitest…](https://medium.com/@manisuec/nodes-native-test-runner-vs-jest-vs-vitest-one-suite-three-runners-real-timings-b78b143fb7a9) | Same 29-test suite on three runners + benchmarks | |
 | [pino-http-context](./pino-http-context) | [Setup logging with Pino and express-http-context in Expressjs](https://techinsights.manisuec.com/nodejs/pino-logger-express-http-context/) | storing and fetching request-scoped context | |
 | [mongoose-hooks](./mongoose-hooks) | [Understanding Mongoose Pre and Post middleware hooks](https://techinsights.manisuec.com/mongodb/mongoose-pre-and-post-hooks-middlewares/) | Pre and post middleware hooks | Minimal snippet |
+| [nodejs-redis-caching](./nodejs-redis-caching) | Redis Caching in Node.js, Parts 1 and 2 | `cacheAside()` wrapper: SWR, single-flight lock, fail-open, invalidation | Runnable demos, Docker Redis |
 | … | | | |
 
 ## How to use

@@ -1,0 +1,18 @@
+{
+  "name": "database-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable experiments for the PostgreSQL transactions and indexes post: overselling races, deadlocks and index timings",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "race": "node race.mjs",
+    "deadlock": "node deadlock.mjs",
+    "indexes": "psql -v ON_ERROR_STOP=1 -f indexes.sql",
+    "insert-cost": "psql -v ON_ERROR_STOP=1 -f insert-cost.sql"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
